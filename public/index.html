@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURELIA — Extra Ordinary Living</title>
+  <!-- প্রিমিয়াম এডিটোরিয়াল গুগল ফন্ট -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- কাস্টম মাউস কার্সর -->
+  <div class="cursor"></div>
+
+  <!-- নেভিগেশন বার -->
+  <header class="navbar">
+    <div class="logo">AURELIA</div>
+    <nav>
+      <a href="#collection">Collection</a>
+      <a href="#story">Philosophy</a>
+      <button id="cart-btn" class="cart-btn">Cart (<span id="cart-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <!-- হিরো সেকশন (Moooi স্টাইল ইমারসিভ ব্যানার) -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=80" alt="Luxury Interior" class="hero-bg">
+    <div class="hero-content">
+      <p class="subtitle">CURATED ART & FURNITURE</p>
+      <h1 class="hero-title">A Life <i>Extraordinary</i></h1>
+      <a href="#collection" class="explore-btn">Explore Collection</a>
+    </div>
+  </section>
+
+  <!-- এডিটোরিয়াল স্টোরি সেকশন -->
+  <section id="story" class="story-section">
+    <div class="story-container">
+      <h2>“Design is not just what it looks like. It is the emotion a space awakens inside you.”</h2>
+      <p>প্রতিটি আসবাবপত্র একেকটি জীবন্ত শিল্পকর্ম। আমাদের সংগ্রহে রয়েছে বিশ্বের সেরা কারিগরদের হাতে তৈরি অনন্য সব সৃষ্টি।</p>
+    </div>
+  </section>
+
+  <!-- প্রোডাক্ট কালেকশন সেকশন (ব্যাকএন্ড থেকে ডাইনামিকভাবে লোড হবে) -->
+  <section id="collection" class="collection-section">
+    <div class="section-header">
+      <span>01 / EXCLUSIVE PIECES</span>
+      <h2>The Signature Collection</h2>
+    </div>
+    <div id="product-grid" class="product-grid">
+      <!-- জাভাস্ক্রিপ্টের মাধ্যমে এখানে প্রোডাক্ট কার্ড যুক্ত হবে -->
+    </div>
+  </section>
+
+  <!-- স্লাইড-আউট শপিং কার্ট এবং চেকআউট ড্রয়ার -->
+  <div id="cart-drawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Selection</h3>
+      <button id="close-cart">&times;</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="total-row">
+        <span>Total:</span>
+        <span>$<span id="cart-total">0</span></span>
+      </div>
+      <form id="checkout-form">
+        <input type="text" id="customer-name" placeholder="আপনার পূর্ণ নাম" required>
+        <input type="text" id="customer-address" placeholder="ডেলিভারি ঠিকানা" required>
+        <button type="submit" class="checkout-btn">Complete Order</button>
+      </form>
+      <p id="order-status" class="order-status"></p>
+    </div>
+  </div>
+
+  <!-- ফুটার -->
+  <footer>
+    <p>&copy; 2026 AURELIA STUDIO. Inspired by Artistic Luxury.</p>
+  </footer>
+
+  <!-- অ্যানিমেশনের জন্য GSAP লাইব্রেরি -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
